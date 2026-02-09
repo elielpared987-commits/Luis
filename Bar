@@ -1,0 +1,211 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tío Luis | Bar & Parrilla</title>
+  <style>
+    :root {
+      --primary: #111827;
+      --accent: #f97316; /* naranja */
+      --bg: #fff7ed;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+    }* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url('https://images.unsplash.com/photo-1550547660-d9450f859349');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+section {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.2rem;
+  color: var(--primary);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 5px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px dashed #e5e7eb;
+  font-size: 0.95rem;
+}
+
+.price {
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.info {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.info a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 26px;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+  </style>
+</head>
+<body><header>
+  <h1>Tío Luis</h1>
+  <p>Bar & Parrilla · Boulogne</p>
+</header><section class="delivery">
+  <h2>🚴 Delivery disponible</h2>
+  <p>También podés pedir desde <strong>PedidoYa</strong> y recibirlo en tu casa.</p>
+  <a href="https://www.pedidosya.com.ar" target="_blank" class="btn-delivery">Pedir por PedidoYa</a>
+</section><section>
+  <h2>Horarios</h2>
+  <div class="cards">
+    <div class="card">Lunes a Jueves<br><strong>12:00 – 00:00</strong></div>
+    <div class="card">Viernes y Sábado<br><strong>12:00 – 02:00</strong></div>
+    <div class="card">Domingo<br><strong>17:00 – 01:00</strong></div>
+  </div>
+</section><section>
+  <h2>Menú</h2>
+  <div class="cards"><div class="card">
+  <h3>Panchos</h3>
+  <div class="menu-item"><span>Clásico</span><span class="price">$3.800</span></div>
+  <div class="menu-item"><span>Alemán</span><span class="price">$6.000</span></div>
+  <div class="menu-item"><span>Brasilero</span><span class="price">$6.000</span></div>
+  <div class="menu-item"><span>Criollo</span><span class="price">$6.000</span></div>
+  <div class="menu-item"><span>Francés</span><span class="price">$6.000</span></div>
+  <div class="menu-item"><span>Italiano</span><span class="price">$6.000</span></div>
+  <div class="menu-item"><span>Mexicano</span><span class="price">$6.000</span></div>
+  <div class="menu-item"><span>Porteño</span><span class="price">$6.000</span></div>
+  <div class="menu-item"><span>Tío Luis</span><span class="price">$6.000</span></div>
+  <div class="menu-item"><span>Uruguayo</span><span class="price">$6.000</span></div>
+</div>
+
+<div class="card">
+  <h3>Hamburguesas (con papas)</h3>
+  <div class="menu-item"><span>Bombastic</span><span class="price">$16.000</span></div>
+  <div class="menu-item"><span>Elegant</span><span class="price">$16.000</span></div>
+  <div class="menu-item"><span>Especial</span><span class="price">$14.500</span></div>
+  <div class="menu-item"><span>Estupenda</span><span class="price">$16.000</span></div>
+  <div class="menu-item"><span>Tío Luis</span><span class="price">$14.500</span></div>
+  <div class="menu-item"><span>Completa</span><span class="price">$14.000</span></div>
+</div>
+
+<div class="card">
+  <h3>Pizzas (8 porciones)</h3>
+  <div class="menu-item"><span>Fugazzetta</span><span class="price">$19.000</span></div>
+  <div class="menu-item"><span>Jamón y morrones</span><span class="price">$20.000</span></div>
+  <div class="menu-item"><span>Muzzarella</span><span class="price">$16.500</span></div>
+  <div class="menu-item"><span>Napolitana</span><span class="price">$19.000</span></div>
+</div>
+
+<div class="card">
+  <h3>Sandwiches</h3>
+  <div class="menu-item"><span>Bondiola</span><span class="price">$16.500</span></div>
+  <div class="menu-item"><span>Chivito uruguayo</span><span class="price">$18.500</span></div>
+  <div class="menu-item"><span>Choripán</span><span class="price">$12.500</span></div>
+  <div class="menu-item"><span>Milanesa</span><span class="price">$16.500</span></div>
+  <div class="menu-item"><span>Milanesa Deluxe</span><span class="price">$17.500</span></div>
+  <div class="menu-item"><span>Suprema de pollo</span><span class="price">$16.500</span></div>
+  <div class="menu-item"><span>Tostado jamón y queso</span><span class="price">$10.000</span></div>
+</div>
+
+<div class="card">
+  <h3>Pastas</h3>
+  <div class="menu-item"><span>Canelones</span><span class="price">$16.500</span></div>
+  <div class="menu-item"><span>Ñoquis</span><span class="price">$16.500</span></div>
+  <div class="menu-item"><span>Ravioles</span><span class="price">$17.000</span></div>
+  <div class="menu-item"><span>Sorrentinos</span><span class="price">$17.000</span></div>
+  <div class="menu-item"><span>Tallarines</span><span class="price">$16.500</span></div>
+</div>
+
+<div class="card">
+  <h3>Picadas</h3>
+  <div class="menu-item"><span>Picada de campo</span><span class="price">$46.000</span></div>
+  <div class="menu-item"><span>Picada de mar</span><span class="price">$46.000</span></div>
+  <div class="menu-item"><span>Picada Tío Luis</span><span class="price">$42.000</span></div>
+</div>
+
+<div class="card">
+  <h3>Comidas elaboradas</h3>
+  <div class="menu-item"><span>Bife a la criolla</span><span class="price">$16.000</span></div>
+  <div class="menu-item"><span>Carne al horno</span><span class="price">$17.500</span></div>
+  <div class="menu-item"><span>Milanesa napolitana</span><span class="price">$18.500</span></div>
+  <div class="menu-item"><span>Guiso de lentejas</span><span class="price">$15.500</span></div>
+  <div class="menu-item"><span>Guiso de mondongo</span><span class="price">$15.500</span></div>
+</div>
+
+  </div>
+</section><section>
+  <h2>Contacto</h2>
+  <div class="info">
+    <p>📍 Av. Avelino Rolón 2300, Boulogne</p>
+    <p>📞 Teléfono</p>
+    <a href="tel:+541165627918">Llamar ahora</a>
+  </div>
+</section><footer>
+  © 2026 · Tío Luis · Bar & Parrilla
+</footer></body>
+</html>
